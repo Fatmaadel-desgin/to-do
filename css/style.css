@@ -1,0 +1,15 @@
+body{
+    height: 5000px;
+}
+.navbar{
+    position: fixed;
+    width: 100%;
+    top:0;
+    left:0;
+    z-index: 99999999999999999999;
+   margin-bottom: 50px;
+
+}
+#el{
+    margin-top: 100px;
+}
